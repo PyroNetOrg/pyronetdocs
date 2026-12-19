@@ -1,0 +1,5 @@
+bin/
+obj/
+*.pyronet.json
+*.session
+.env
