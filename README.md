@@ -4,7 +4,7 @@ Telegram Documentation & Inline Search Bot (**[@PyroNetBotDocsBot](https://t.me/
 
 ## Features
 
-- Uses `PyroNet` NuGet package (`1.0.2`)
+- Uses `PyroNet` NuGet package (`1.0.6`)
 - Auto-syncs live TL schema (`types`, `methods`, `layer`) every 15 minutes from `WorldOfPyroNet/PyroNet`
 - Supports inline mode (`@PyroNetBotDocsBot <query>`) with C# snippets and doc links
 - Commands: `/start`, `/help`, `/install`, `/layer`, `/types`, `/methods`, `/type`, `/method`, `/examples`, `/refresh`
